@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="EXAMORA is an interactive examination practice and learning platform.">
+
+    <title>EXAMORA | Learn. Practise. Improve.</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a href="index.html" class="logo" aria-label="EXAMORA Home">
+            EXAM<span>ORA</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <a href="#practice" class="header-button">Start Practising</a>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">YOUR LEARNING JOURNEY STARTS HERE</p>
+
+                <h1>
+                    Learn Better.<br>
+                    Practise Smarter.<br>
+                    <span>Achieve More.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Welcome to EXAMORA, an interactive examination
+                    practice platform designed to help you test your
+                    knowledge, understand your mistakes, and improve
+                    your performance.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#practice" class="primary-button">
+                        Start Practising
+                    </a>
+
+                    <a href="#features" class="secondary-button">
+                        Explore Features
+                    </a>
+                </div>
+
+                <div class="hero-note">
+                    <span>✓</span>
+                    Practise at your own pace and learn from every attempt.
+                </div>
+
+            </div>
+
+            <div class="hero-card">
+
+                <div class="card-top">
+                    <div>
+                        <p class="card-label">YOUR NEXT STEP</p>
+                        <h2>Ready to improve?</h2>
+                    </div>
+
+                    <div class="card-icon" aria-hidden="true">✦</div>
+                </div>
+
+                <div class="progress-section">
+                    <div class="progress-heading">
+                        <span>Learning progress</span>
+                        <span class="progress-number">START HERE</span>
+                    </div>
+
+                    <div class="progress-track">
+                        <div class="progress-fill"></div>
+                    </div>
+                </div>
+
+                <div class="mini-feature">
+                    <div class="mini-icon">01</div>
+                    <div>
+                        <h3>Choose a subject</h3>
+                        <p>Find a topic you want to practise.</p>
+                    </div>
+                </div>
+
+                <div class="mini-feature">
+                    <div class="mini-icon">02</div>
+                    <div>
+                        <h3>Take a practice test</h3>
+                        <p>Answer questions and test yourself.</p>
+                    </div>
+                </div>
+
+                <div class="mini-feature">
+                    <div class="mini-icon">03</div>
+                    <div>
+                        <h3>Learn from your results</h3>
+                        <p>Review your answers and improve.</p>
+                    </div>
+                </div>
+
+                <p class="card-footer">
+                    Every question is an opportunity to learn.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="features-section" id="features">
+
+            <div class="section-heading">
+                <p class="eyebrow">WHY EXAMORA?</p>
+
+                <h2>A smarter way to prepare</h2>
+
+                <p>
+                    More than answering questions, EXAMORA aims to help
+                    you understand what you know and what to learn next.
+                </p>
+            </div>
+
+            <div class="features-grid">
+
+                <article class="feature-card">
+                    <div class="feature-icon">◷</div>
+                    <h3>Timed Practice</h3>
+                    <p>
+                        Practise answering questions within a defined
+                        time limit.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">✓</div>
+                    <h3>Instant Results</h3>
+                    <p>
+                        See your score after completing a supported
+                        practice test.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">◎</div>
+                    <h3>Answer Review</h3>
+                    <p>
+                        Review your answers and learn from explanations
+                        provided with the questions.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">↗</div>
+                    <h3>Keep Improving</h3>
+                    <p>
+                        Use your practice results to identify areas
+                        that need more attention.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="practice-section" id="practice">
+
+            <div class="practice-content">
+
+                <p class="eyebrow">YOUR NEXT CHALLENGE</p>
+
+                <h2>Your success starts with practice.</h2>
+
+                <p>
+                    Take the first step towards a better learning
+                    experience. Your practice dashboard will help
+                    you get started.
+                </p>
+
+                <button type="button" 
+                        id="startPracticeButton"
+                >
+                    Explore Practice Tests
+                </button>
+
+                <p id="practiceMessage" class="status-message"
+                   role="status" aria-live="polite"></p>
+
+            </div>
+
+        </section>
+
+        <section class="about-section" id="about">
+
+            <div class="section-heading">
+                <p class="eyebrow">ABOUT THE PROJECT</p>
+
+                <h2>Built to make learning meaningful</h2>
+
+                <p>
+                    EXAMORA is a developing educational web application
+                    focused on interactive practice, useful feedback,
+                    and a clear student experience.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <a href="#home" class="footer-logo">
+            EXAM<span>ORA</span>
+        </a>
+
+        <p>
+            Learn. Practise. Improve.
+        </p>
+
+        <p class="copyright">
+            &copy; <span id="currentYear"></span> EXAMORA.
+            Educational practice platform.
+        </p>
+
+        <p class="disclaimer">
+            EXAMORA is an independent project and is not an official
+            university examination platform.
+        </p>
+
+    </footer>
+
+</body>
+</html>

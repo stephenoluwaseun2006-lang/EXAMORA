@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EXAMORA | Practice Test</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="practice.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a href="index.html" class="logo">
+            EXAM<span>ORA</span>
+        </a>
+
+        <a href="index.html" class="header-button">
+            Back Home
+        </a>
+    </header>
+
+    <main class="exam-container">
+
+        <section class="exam-heading">
+            <p class="eyebrow">EXAMORA PRACTICE CENTRE</p>
+
+            <h1>Test Your Knowledge</h1>
+
+            <p>
+                Answer the questions carefully and review
+                your performance when you finish.
+            </p>
+        </section>
+
+        <section class="exam-card" id="examCard">
+
+            <div class="exam-top">
+                <span id="questionCounter">Question 1 of 5</span>
+
+                <div class="timer">
+                    Time left: <span id="timer">05:00</span>
+                </div>
+            </div>
+
+            <div class="progress-track exam-progress">
+                <div
+                    class="progress-fill"
+                    id="questionProgress"
+                ></div>
+            </div>
+
+            <div id="questionArea">
+
+                <h2 id="questionText">
+                    Loading question...
+                </h2>
+
+                <div id="answerOptions"></div>
+
+            </div>
+
+            <p
+                id="examMessage"
+                class="exam-message"
+                role="status"
+                aria-live="polite"
+            ></p>
+
+            <div class="exam-navigation">
+
+                <button
+                    type="button"
+                    id="previousButton"
+                    class="exam-secondary-button"
+                >
+                    Previous
+                </button>
+
+                <button
+                    type="button"
+                    id="nextButton"
+                    class="exam-primary-button"
+                >
+                    Next Question
+                </button>
+
+                <button
+                    type="button"
+                    id="submitButton"
+                    class="exam-primary-button"
+                    hidden
+                >
+                    Submit Test
+                </button>
+
+            </div>
+
+        </section>
+
+        <section
+            class="result-card"
+            id="resultCard"
+            hidden
+        >
+            <p class="eyebrow">YOUR PERFORMANCE</p>
+
+            <h2>Practice Test Completed!</h2>
+
+            <p class="result-score" id="resultScore"></p>
+
+            <p id="resultMessage"></p>
+
+            <h3>Review Your Answers</h3>
+
+            <div id="answerReview"></div>
+
+            <button
+                type="button"
+                id="restartButton"
+                class="exam-primary-button"
+            >
+                Try Again
+            </button>
+
+            <a href="index.html" class="result-home-link">
+                Return Home
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <a href="index.html" class="footer-logo">
+            EXAM<span>ORA</span>
+        </a>
+
+        <p>Learn. Practise. Improve.</p>
+
+        <p class="copyright">
+            &copy; <span id="currentYear"></span> EXAMORA.
+        </p>
+    </footer>
+
+</body>
+</html>

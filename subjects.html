@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EXAMORA | Choose a Subject</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a href="index.html" class="logo">
+            EXAM<span>ORA</span>
+        </a>
+
+        <a href="index.html" class="header-button">
+            Back Home
+        </a>
+    </header>
+
+    <main class="subjects-container">
+
+        <section class="subjects-heading">
+            <p class="eyebrow">EXAMORA LEARNING CENTRE</p>
+
+            <h1>Choose Your Subject</h1>
+
+            <p>
+                Select a subject below to begin your practice
+                examination. Choose carefully and do your best.
+            </p>
+        </section>
+
+        <section class="subjects-grid">
+
+            <article class="subject-card">
+                <div class="subject-icon">💻</div>
+                <h2>Computer Science</h2>
+                <p>
+                    Practise questions on computers,
+                    programming and information technology.
+                </p>
+                <a href="practice.html?subject=computer-science"
+                   class="subject-button">
+                    Start Practising
+                </a>
+            </article>
+
+            <article class="subject-card">
+                <div class="subject-icon">📐</div>
+                <h2>Mathematics</h2>
+                <p>
+                    Improve your understanding of mathematical
+                    concepts and problem-solving.
+                </p>
+                <button class="subject-button coming-soon"
+                        type="button" disabled>
+                    Coming Soon
+                </button>
+            </article>
+
+            <article class="subject-card">
+                <div class="subject-icon">📚</div>
+                <h2>English Language</h2>
+                <p>
+                    Practise grammar, vocabulary,
+                    comprehension and writing.
+                </p>
+                <button class="subject-button coming-soon"
+                        type="button" disabled>
+                    Coming Soon
+                </button>
+            </article>
+
+            <article class="subject-card">
+                <div class="subject-icon">⚛️</div>
+                <h2>Physics</h2>
+                <p>
+                    Test your knowledge of energy,
+                    motion, forces and matter.
+                </p>
+                <button class="subject-button coming-soon"
+                        type="button" disabled>
+                    Coming Soon
+                </button>
+            </article>
+
+            <article class="subject-card">
+                <div class="subject-icon">🧬</div>
+                <h2>Biology</h2>
+                <p>
+                    Explore questions about living things
+                    and biological processes.
+                </p>
+                <button class="subject-button coming-soon"
+                        type="button" disabled>
+                    Coming Soon
+                </button>
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <a href="index.html" class="footer-logo">
+            EXAM<span>ORA</span>
+        </a>
+
+        <p>Learn. Practise. Improve.</p>
+
+        <p class="copyright">
+            &copy; <span id="currentYear"></span> EXAMORA.
+        </p>
+    </footer>
+
+    <script>
+        document.getElementById("currentYear").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>
